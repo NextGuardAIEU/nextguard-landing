@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nextGuard — security for AI coding agents</title>
+<meta name="description" content="nextGuard watches AI coding agents on every developer machine, flags what needs a look and shows the evidence behind every alert. Built in Europe.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="/">
+<link rel="alternate" hreflang="es" href="/es/">
+<link rel="alternate" hreflang="x-default" href="/">
+<style>
+body{margin:0;background:linear-gradient(180deg,#CFE6F8 0%,#E4F1FB 38%,#F3F8FD 100%) fixed,#E4F1FB;color:#15304A;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;line-height:1.5}
+a{color:#2C6E9E}a:hover{color:#1F5682}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #2C6E9E;outline-offset:2px}
+/* Added on export: the canvas was designed at 1440px wide. */
+@media (max-width: 640px){
+header{border-radius:28px!important}
+h1{font-size:40px!important}
+}
+</style>
+</head>
+<body>
+<div style="box-sizing: border-box; width: 100%; padding: 16px 16px 40px; font-variant-numeric: tabular-nums">
+
+<!-- Nav -->
+<header style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px 12px 18px; border-radius: 999px; background: rgba(255,255,255,.72); border: 1px solid rgba(255,255,255,.9); box-shadow: 0 10px 30px rgba(90,140,190,.12)">
+  <a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #12385A; font-weight: 700; font-size: 17px; letter-spacing: -0.01em">
+    <svg width="36" height="36" viewBox="0 0 512 512" aria-hidden="true" style="flex: none; display: block"><rect width="512" height="512" rx="112" fill="#003399"></rect><path d="M256 76.8 L392.5 128 V247.5 C392.5 341.3 324.3 401 256 435.2 C187.7 401 119.5 341.3 119.5 247.5 V128 Z" fill="none" stroke="#FFCC00" stroke-width="30" stroke-linejoin="round"></path><path d="M256 140.8 L341.3 175 V251.7 C341.3 311.5 298.7 349.9 256 371.2 C213.3 349.9 170.7 311.5 170.7 251.7 V175 Z" fill="#FFCC00" fill-opacity="0.25"></path><polyline points="209.1,256 243.2,290.1 307.2,221.9" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"></polyline></svg>
+    nextGuard
+  </a>
+  <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+    <a href="#product" style="padding: 10px 14px; border-radius: 999px; color: #3B5470; text-decoration: none; font-weight: 500; font-size: 14px">Product</a>
+    <a href="#how" style="padding: 10px 14px; border-radius: 999px; color: #3B5470; text-decoration: none; font-weight: 500; font-size: 14px">How it works</a>
+    <a href="#privacy" style="padding: 10px 14px; border-radius: 999px; color: #3B5470; text-decoration: none; font-weight: 500; font-size: 14px">Privacy</a>
+    <a href="#access" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; margin-left: 6px; border-radius: 999px; background: #CFE4F8; color: #12385A; text-decoration: none; font-weight: 600; font-size: 14px">Request early access</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="top" style="max-width: 1180px; margin: 0 auto; padding: 88px 8px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+  <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+    <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.8); font-size: 13px; color: #3B5470">
+      <span style="width: 8px; height: 8px; border-radius: 50%; background: #1F9D5B"></span>
+      AI agent security, built in Europe
+    </span>
+    <h1 style="margin: 0; font-size: 56px; line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; color: #12385A">Know what your AI agents do on every developer machine.</h1>
+    <p style="margin: 0; font-size: 19px; line-height: 1.55; color: #3B5470; max-width: 560px">Coding agents run commands, install packages and reach the network with your engineers’ access. nextGuard watches them from the endpoint, flags what needs a look, and shows you the evidence behind every alert.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px">
+      <a href="#access" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #CFE4F8; color: #12385A; text-decoration: none; font-weight: 600; font-size: 15px">Request early access</a>
+      <a href="#how" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 2px 8px rgba(90,140,190,.16); color: #15304A; text-decoration: none; font-weight: 600; font-size: 15px">See how it works</a>
+    </div>
+    <p style="margin: 0; font-size: 13px; color: #4F6680">Works with Claude Code and Codex today. macOS available, Windows in development.</p>
+  </div>
+
+  <!-- Product preview -->
+  <figure aria-label="Illustrative nextGuard detections view" style="flex: 1 1 460px; min-width: 0; margin: 0; padding: 24px; border-radius: 24px; background: #FFFFFF; box-shadow: 0 12px 34px rgba(90,140,190,.14); display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+      <span style="font-size: 16px; font-weight: 600; color: #12385A">Detections</span>
+      <span style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; background: #E8F5EE; color: #1F7A4D; font-size: 12.5px; font-weight: 600">
+        <span style="width: 7px; height: 7px; border-radius: 50%; background: #1F9D5B"></span>Collector live
+      </span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 16px; background: #FFF4F3">
+      <span style="width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: #FEECEB; color: #B42318">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"></path><path d="M12 17h.01"></path><path d="M10.3 3.9L2.4 18a2 2 0 001.7 3h15.8a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"></path></svg>
+      </span>
+      <div style="flex: 1 1 200px; min-width: 0">
+        <div style="font-weight: 600; font-size: 15px">3 detections need a look</div>
+        <div style="font-size: 12.5px; color: #4F6680">Since 09:00 on this Mac</div>
+      </div>
+      <span style="padding: 2px 9px; border-radius: 999px; background: #FEECEB; color: #B42318; font-size: 12px; font-weight: 600">1 high</span>
+      <span style="padding: 2px 9px; border-radius: 999px; background: #FFF1E6; color: #9A3412; font-size: 12px; font-weight: 600">2 medium</span>
+    </div>
+    <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+      <li style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 16px; background: #F7FAFE">
+        <span style="padding: 2px 9px; border-radius: 999px; background: #FCE7EF; color: #B4235A; font-size: 12px; font-weight: 600">Malware host</span>
+        <span style="flex: 1 1 180px; min-width: 0; font-size: 13.5px">Agent tool call reached <code style="font-family: ui-monospace,'SF Mono',Menlo,monospace; font-size: 12.5px">cdn-update[.]example</code></span>
+        <span style="padding: 2px 9px; border-radius: 999px; background: #FEECEB; color: #B42318; font-size: 12px; font-weight: 600">High</span>
+      </li>
+      <li style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 16px; background: #F7FAFE">
+        <span style="padding: 2px 9px; border-radius: 999px; background: #E7EEFB; color: #2D5DB8; font-size: 12px; font-weight: 600">Dependency</span>
+        <span style="flex: 1 1 180px; min-width: 0; font-size: 13.5px">Pinned version has a public PoC candidate</span>
+        <span style="padding: 2px 9px; border-radius: 999px; background: #FFF1E6; color: #9A3412; font-size: 12px; font-weight: 600">Medium</span>
+      </li>
+      <li style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 16px; background: #F7FAFE">
+        <span style="padding: 2px 9px; border-radius: 999px; background: #F1ECFD; color: #6B3FD1; font-size: 12px; font-weight: 600">Don’t ask mode</span>
+        <span style="flex: 1 1 180px; min-width: 0; font-size: 13.5px">Session started with approvals turned off</span>
+        <span style="padding: 2px 9px; border-radius: 999px; background: #FFF1E6; color: #9A3412; font-size: 12px; font-weight: 600">Medium</span>
+      </li>
+    </ul>
+    <figcaption style="font-size: 12px; color: #4F6680">Illustrative example. Hostnames and alerts are not from a real customer.</figcaption>
+  </figure>
+</section>
+
+<!-- Problem statement -->
+<section style="max-width: 1180px; margin: 0 auto; padding: 0 8px 80px">
+  <div style="padding: 40px 44px; border-radius: 24px; background: #FFFFFF; box-shadow: 0 12px 34px rgba(90,140,190,.14); display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+    <h2 style="flex: 1 1 320px; margin: 0; font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; color: #12385A">Your agents act with a developer’s keys. Your security tools see a developer.</h2>
+    <p style="flex: 1 1 420px; margin: 0; font-size: 16px; color: #3B5470">EDR sees a shell. The proxy sees a request. Neither knows that an agent wrote the command, which prompt led to it, or whether a person approved it. nextGuard joins those pieces on the machine where the agent runs.</p>
+  </div>
+</section>
+
+<!-- Product -->
+<section id="product" style="max-width: 1180px; margin: 0 auto; padding: 0 8px 88px; display: flex; flex-direction: column; gap: 32px">
+  <div style="display: flex; flex-direction: column; gap: 10px; max-width: 680px">
+    <span style="font-size: 13px; font-weight: 600; color: #2C6E9E; letter-spacing: 0.04em; text-transform: uppercase">Product</span>
+    <h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; color: #12385A">One view of agent activity, with the evidence attached</h2>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px">
+
+    <article style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #EAF3FC; color: #2C6E9E">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-5-6-5"></path><path d="M12 19h8"></path></svg>
+      </span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Agent timeline</h3>
+      <p style="margin: 0; color: #3B5470">Prompts, tool calls, commands and file changes from each coding agent, in order, per session.</p>
+    </article>
+
+    <article style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #FCE7EF; color: #B4235A">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 010 18"></path><path d="M12 3a14 14 0 000 18"></path></svg>
+      </span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Network destinations</h3>
+      <p style="margin: 0; color: #3B5470">Every host an agent contacts, matched against a malware-host feed you choose and review.</p>
+    </article>
+
+    <article style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #E7EEFB; color: #2D5DB8">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"></path><path d="M3 8v8l9 5 9-5V8"></path><path d="M12 13v8"></path></svg>
+      </span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Dependency protection</h3>
+      <p style="margin: 0; color: #3B5470">We monitor your code dependencies to stop attacks that come through them.</p>
+    </article>
+
+    <article style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #F1ECFD; color: #6B3FD1">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 017.5-2"></path></svg>
+      </span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Risky agent settings</h3>
+      <p style="margin: 0; color: #3B5470">Sessions that skip approvals, and actions the agent’s own safety checks blocked, so you see attempts as well as successes.</p>
+    </article>
+
+    <article style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #F7E8F7; color: #8A2E8F">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 9l3 3-3 3"></path><path d="M13 15h4"></path></svg>
+      </span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Script and AI prompt checks</h3>
+      <p style="margin: 0; color: #3B5470">Suspicious scripts and sensitive data in browser AI prompts, classified by a small model that runs locally. <span style="white-space: nowrap; padding: 1px 8px; border-radius: 999px; background: #EDEFF2; color: #4A5160; font-size: 12px; font-weight: 600">In preview</span></p>
+    </article>
+
+    <article style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: #E8F5EE; color: #1F7A4D">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"></path></svg>
+      </span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Triage that stays honest</h3>
+      <p style="margin: 0; color: #3B5470">Mark an occurrence not relevant, keep the reason, ask an agent for a second opinion. Severity is never silently rewritten.</p>
+    </article>
+  </div>
+</section>
+
+<!-- How it works -->
+<section id="how" style="max-width: 1180px; margin: 0 auto; padding: 0 8px 88px; display: flex; flex-direction: column; gap: 32px">
+  <div style="display: flex; flex-direction: column; gap: 10px; max-width: 680px">
+    <span style="font-size: 13px; font-weight: 600; color: #2C6E9E; letter-spacing: 0.04em; text-transform: uppercase">How it works</span>
+    <h2 style="margin: 0; font-size: 36px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; color: #12385A">Simple to roll out, quiet until it matters</h2>
+    <p style="margin: 0; font-size: 17px; color: #3B5470">Start with AI agent security. Grow into full endpoint protection when you are ready.</p>
+  </div>
+  <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px">
+    <li style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #12385A; color: #FFFFFF; font-weight: 700">1</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Deploy</h3>
+      <p style="margin: 0; color: #3B5470">Roll nextGuard out to your developer machines. Engineers keep working the way they do today.</p>
+    </li>
+    <li style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #12385A; color: #FFFFFF; font-weight: 700">2</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">See</h3>
+      <p style="margin: 0; color: #3B5470">Get a clear picture of what each AI agent does, as it happens.</p>
+    </li>
+    <li style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #12385A; color: #FFFFFF; font-weight: 700">3</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600">Act</h3>
+      <p style="margin: 0; color: #3B5470">Be alerted when something needs a look, with the context to decide quickly.</p>
+    </li>
+    <li style="padding: 28px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 10px 28px rgba(90,140,190,.12); display: flex; flex-direction: column; gap: 12px">
+      <span style="width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #12385A; color: #FFFFFF; font-weight: 700">4</span>
+      <h3 style="margin: 0; font-size: 17px; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 8px">Extend to EDR <span style="padding: 1px 8px; border-radius: 999px; background: #EDEFF2; color: #4A5160; font-size: 12px; font-weight: 600">Coming soon</span></h3>
+      <p style="margin: 0; color: #3B5470">Move from AI agent security to full EDR with a few integrations. Your agent and endpoint security work as one.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- Privacy -->
+<section id="privacy" style="max-width: 1180px; margin: 0 auto; padding: 0 8px 88px">
+  <div style="padding: 44px; border-radius: 24px; background: #FFFFFF; box-shadow: 0 12px 34px rgba(90,140,190,.14); display: flex; flex-wrap: wrap; gap: 40px">
+    <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+      <span style="font-size: 13px; font-weight: 600; color: #2C6E9E; letter-spacing: 0.04em; text-transform: uppercase">Privacy by design</span>
+      <h2 style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; color: #12385A">Your data stays in the EU</h2>
+      <p style="margin: 0; font-size: 16px; color: #3B5470">nextGuard is a European company. We built it for teams that need their security data to stay under European rules.</p>
+    </div>
+    <ul style="flex: 1 1 420px; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px">
+      <li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: #E8F5EE; color: #1F7A4D"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>EU-based company, operating under EU law.</span></li>
+      <li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: #E8F5EE; color: #1F7A4D"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Your data is stored and processed in the EU.</span></li>
+      <li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: #E8F5EE; color: #1F7A4D"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Designed with GDPR, NIS2 and the AI Act in mind.</span></li>
+      <li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: #E8F5EE; color: #1F7A4D"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>You stay in control of what is shared, and with whom.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="access" style="max-width: 1180px; margin: 0 auto; padding: 0 8px 64px">
+  <div style="padding: 52px 44px; border-radius: 24px; background: #FFFFFF; box-shadow: 0 12px 34px rgba(90,140,190,.14); display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+    <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; color: #12385A">Join the design partner program</h2>
+      <p style="margin: 0; font-size: 16px; color: #3B5470">We are working with a small group of European engineering and security teams. [Pilot terms: seats, duration, price]</p>
+    </div>
+    <form style="flex: 1 1 420px; min-width: 0; display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end">
+      <label style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #3B5470">Work email
+        <input type="email" placeholder="you@company.eu" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 0 18px; border: 1px solid #E6EEF6; border-radius: 999px; background: #F7FAFE; font: inherit; font-size: 15px; font-weight: 400; color: #15304A">
+      </label>
+      <button type="button" style="min-height: 48px; padding: 0 24px; border: 0; border-radius: 999px; background: #CFE4F8; color: #12385A; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Request early access</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer style="max-width: 1180px; margin: 0 auto; padding: 8px 8px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #4F6680">
+  <span>© 2026 [Company name]. Built in [City], EU.</span>
+  <span style="display: flex; gap: 18px; flex-wrap: wrap"><a href="#privacy">Privacy</a><a href="#how">Security</a><a href="#access">Contact</a><a href="/es/" hreflang="es" lang="es">Español</a></span>
+</footer>
+
+</div>
+</body>
+</html>
